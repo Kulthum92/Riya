@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NourishPlan — Meal Planning Services</title>
+    <meta name="description"
+        content="Professional meal planning services across multiple locations. Personalized nutrition plans for families, athletes, and individuals seeking healthier lifestyles." />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════
+       FLOATING FOOD ICONS (Anti-Gravity Effect)
+  ═══════════════════════════════════════════ -->
+    <div class="floating-icons" aria-hidden="true">
+        <span class="float-icon" data-speed="1.2">🍎</span>
+        <span class="float-icon" data-speed="0.8">🥑</span>
+        <span class="float-icon" data-speed="1.5">🥦</span>
+        <span class="float-icon" data-speed="0.6">🍊</span>
+        <span class="float-icon" data-speed="1.0">🥕</span>
+        <span class="float-icon" data-speed="1.3">🍇</span>
+        <span class="float-icon" data-speed="0.9">🫐</span>
+        <span class="float-icon" data-speed="1.1">🍓</span>
+        <span class="float-icon" data-speed="0.7">🥗</span>
+        <span class="float-icon" data-speed="1.4">🍋</span>
+        <span class="float-icon" data-speed="1.0">🥝</span>
+        <span class="float-icon" data-speed="0.5">🌽</span>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+       NAVIGATION BAR
+  ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">Nourish<span class="logo-accent">Plan</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#locations" class="nav-link">Locations</a></li>
+                <li><a href="#meal-plans" class="nav-link">Meal Plans</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes" aria-hidden="true">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-content fade-in">
+            <p class="hero-tagline">Welcome to NourishPlan</p>
+            <h1 class="hero-title">
+                Nourish Your Body,<br />
+                <span class="title-accent">Transform Your Life</span>
+            </h1>
+            <p class="hero-description">
+                We create personalized, science-backed meal plans tailored to your lifestyle,
+                health goals, and taste preferences — delivered with warmth and care across
+                multiple locations.
+            </p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Get Your Plan</a>
+                <a href="#about" class="btn btn-outline">Learn More</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="15000">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span>
+                    <span class="stat-label">Expert Dietitians</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Locations</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-tag">About Us</p>
+                <h2 class="section-title">The Art of <span class="accent">Mindful Eating</span></h2>
+                <p class="section-subtitle">
+                    Proper meal planning isn't just about food — it's about building a sustainable,
+                    joyful relationship with nutrition that supports your well-being.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card fade-in" data-delay="0">
+                    <div class="about-icon">🎯</div>
+                    <h3>Personalized Approach</h3>
+                    <p>Every meal plan is crafted uniquely for you, considering your health conditions, dietary
+                        preferences, and daily schedule.</p>
+                </div>
+
+                <div class="about-card fade-in" data-delay="100">
+                    <div class="about-icon">🔬</div>
+                    <h3>Science-Backed</h3>
+                    <p>Our plans are rooted in the latest nutritional science, ensuring you receive balanced,
+                        evidence-based guidance.</p>
+                </div>
+
+                <div class="about-card fade-in" data-delay="200">
+                    <div class="about-icon">👨‍👩‍👧‍👦</div>
+                    <h3>For Everyone</h3>
+                    <p>Whether you're a busy professional, a growing family, or a dedicated athlete — we have the
+                        perfect plan for you.</p>
+                </div>
+
+                <div class="about-card fade-in" data-delay="300">
+                    <div class="about-icon">💝</div>
+                    <h3>Ongoing Support</h3>
+                    <p>Your journey doesn't end with a plan. We offer continuous support, adjustments, and check-ins to
+                        keep you on track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       SERVICES SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-tag">Our Services</p>
+                <h2 class="section-title">What We <span class="accent">Offer</span></h2>
+                <p class="section-subtitle">
+                    Comprehensive meal planning services designed to meet diverse nutritional needs
+                    with care and expertise.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card fade-in" data-delay="0">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-weight-scale"></i>
+                    </div>
+                    <h3>Weight Management Plans</h3>
+                    <p>
+                        Sustainable meal plans designed to help you achieve your ideal weight
+                        through balanced nutrition — no crash diets, just healthy living.
+                    </p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card fade-in" data-delay="100">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-people-roof"></i>
+                    </div>
+                    <h3>Family Meal Planning</h3>
+                    <p>
+                        Wholesome, budget-friendly meal solutions for the whole family.
+                        We make it easy to keep everyone nourished and happy.
+                    </p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card fade-in" data-delay="200">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Athlete Nutrition Plans</h3>
+                    <p>
+                        Performance-optimized nutrition for athletes of all levels.
+                        Fuel your training, enhance recovery, and reach your peak.
+                    </p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card fade-in" data-delay="300">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Vegetarian & Vegan Plans</h3>
+                    <p>
+                        Delicious plant-based meal plans that ensure complete nutritional
+                        balance while respecting your dietary choices.
+                    </p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card fade-in" data-delay="400">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Medical Diet Support</h3>
+                    <p>
+                        Specialized meal plans for managing diabetes, heart conditions,
+                        allergies, and other health-related dietary needs.
+                    </p>
+                    <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       LOCATIONS SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="section locations" id="locations">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-tag">Our Locations</p>
+                <h2 class="section-title">Find Us <span class="accent">Near You</span></h2>
+                <p class="section-subtitle">
+                    We're proud to serve communities across multiple cities.
+                    Visit us or book a virtual consultation from anywhere.
+                </p>
+            </div>
+
+            <div class="locations-grid">
+                <div class="location-card fade-in" data-delay="0">
+                    <div class="location-img" style="background: linear-gradient(135deg, #ff9a9e, #fad0c4);">
+                        <span class="location-emoji">🏙️</span>
+                    </div>
+                    <div class="location-info">
+                        <h3>New York City</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 245 Park Avenue, Manhattan</p>
+                        <p><i class="fas fa-phone"></i> (212) 555-0147</p>
+                        <span class="location-badge">Flagship</span>
+                    </div>
+                </div>
+
+                <div class="location-card fade-in" data-delay="100">
+                    <div class="location-img" style="background: linear-gradient(135deg, #fbc2eb, #a6c1ee);">
+                        <span class="location-emoji">🌴</span>
+                    </div>
+                    <div class="location-info">
+                        <h3>Los Angeles</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 1200 Sunset Blvd, Hollywood</p>
+                        <p><i class="fas fa-phone"></i> (310) 555-0298</p>
+                        <span class="location-badge">Popular</span>
+                    </div>
+                </div>
+
+                <div class="location-card fade-in" data-delay="200">
+                    <div class="location-img" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);">
+                        <span class="location-emoji">🌊</span>
+                    </div>
+                    <div class="location-info">
+                        <h3>Miami</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 800 Brickell Ave, Downtown</p>
+                        <p><i class="fas fa-phone"></i> (305) 555-0176</p>
+                        <span class="location-badge">New</span>
+                    </div>
+                </div>
+
+                <div class="location-card fade-in" data-delay="300">
+                    <div class="location-img" style="background: linear-gradient(135deg, #d4fc79, #96e6a1);">
+                        <span class="location-emoji">🏔️</span>
+                    </div>
+                    <div class="location-info">
+                        <h3>Denver</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 1601 Wewatta St, LoDo</p>
+                        <p><i class="fas fa-phone"></i> (720) 555-0321</p>
+                        <span class="location-badge">Growing</span>
+                    </div>
+                </div>
+
+                <div class="location-card fade-in" data-delay="400">
+                    <div class="location-img" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                        <span class="location-emoji">🎵</span>
+                    </div>
+                    <div class="location-info">
+                        <h3>Nashville</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 315 Broadway, Downtown</p>
+                        <p><i class="fas fa-phone"></i> (615) 555-0412</p>
+                        <span class="location-badge">Popular</span>
+                    </div>
+                </div>
+
+                <div class="location-card fade-in" data-delay="500">
+                    <div class="location-img" style="background: linear-gradient(135deg, #ff9a9e, #fecfef);">
+                        <span class="location-emoji">🌉</span>
+                    </div>
+                    <div class="location-info">
+                        <h3>San Francisco</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 580 Market St, Financial</p>
+                        <p><i class="fas fa-phone"></i> (415) 555-0589</p>
+                        <span class="location-badge">New</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       MEAL PLANS SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="section meal-plans" id="meal-plans">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-tag">Meal Plans</p>
+                <h2 class="section-title">Choose Your <span class="accent">Perfect Plan</span></h2>
+                <p class="section-subtitle">
+                    Flexible options crafted with love to suit every lifestyle and budget.
+                </p>
+            </div>
+
+            <div class="plans-grid">
+                <div class="plan-card fade-in" data-delay="0">
+                    <div class="plan-header">
+                        <h3>Starter</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">49</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Weekly meal plan</li>
+                        <li><i class="fas fa-check"></i> Grocery list included</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-check"></i> 10 easy recipes</li>
+                        <li class="disabled"><i class="fas fa-times"></i> One-on-one consultation</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Custom adjustments</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline plan-btn">Get Started</a>
+                </div>
+
+                <div class="plan-card featured fade-in" data-delay="150">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Premium</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Daily meal plan</li>
+                        <li><i class="fas fa-check"></i> Grocery list included</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> 30+ curated recipes</li>
+                        <li><i class="fas fa-check"></i> Monthly consultation</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Custom adjustments</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary plan-btn">Get Started</a>
+                </div>
+
+                <div class="plan-card fade-in" data-delay="300">
+                    <div class="plan-header">
+                        <h3>Elite</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">179</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Full custom meal plan</li>
+                        <li><i class="fas fa-check"></i> Grocery list + prep guide</li>
+                        <li><i class="fas fa-check"></i> 24/7 dedicated support</li>
+                        <li><i class="fas fa-check"></i> Unlimited recipes</li>
+                        <li><i class="fas fa-check"></i> Weekly consultation</li>
+                        <li><i class="fas fa-check"></i> Unlimited adjustments</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline plan-btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       TESTIMONIALS SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-tag">Testimonials</p>
+                <h2 class="section-title">What Our <span class="accent">Clients Say</span></h2>
+                <p class="section-subtitle">
+                    We're honored to be part of so many wellness journeys.
+                    Here's what some of our wonderful clients have shared.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in" data-delay="0">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "NourishPlan completely changed my relationship with food. The meal plans are
+                        delicious, easy to follow, and I've never felt healthier. The team truly cares!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SE</div>
+                        <div>
+                            <strong>Sarah E.</strong>
+                            <span>New York City</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in" data-delay="150">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "As an athlete, finding the right nutrition was always a challenge. Their sports
+                        plan boosted my performance and recovery. Absolutely recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div>
+                            <strong>Marcus R.</strong>
+                            <span>Los Angeles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in" data-delay="300">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Planning meals for a family of five used to be so stressful. NourishPlan made it
+                        simple and even fun! The kids love the recipes too."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JP</div>
+                        <div>
+                            <strong>Jennifer P.</strong>
+                            <span>Denver</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════ -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <p class="section-tag">Get in Touch</p>
+                <h2 class="section-title">We'd Love to <span class="accent">Hear From You</span></h2>
+                <p class="section-subtitle">
+                    Have questions or ready to start your journey? Reach out —
+                    our friendly team is here to help.
+                </p>
+            </div>
+
+            <div class="contact-wrapper fade-in">
+                <div class="contact-info-cards">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Email Us</h4>
+                        <p>hello@nourishplan.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <h4>Call Us</h4>
+                        <p>(800) 555-MEAL</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-clock"></i></div>
+                        <h4>Hours</h4>
+                        <p>Mon–Sat: 8AM – 7PM</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+                            <span class="error-message" id="firstNameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+                            <span class="error-message" id="lastNameError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890" />
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="service">Service You're Interested In</label>
+                        <select id="service" name="service">
+                            <option value="">Please select a service...</option>
+                            <option value="weight">Weight Management</option>
+                            <option value="family">Family Meal Planning</option>
+                            <option value="athlete">Athlete Nutrition</option>
+                            <option value="vegan">Vegetarian/Vegan Plans</option>
+                            <option value="medical">Medical Diet Support</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Tell us about your goals and how we can help you..." required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading"><i class="fas fa-spinner fa-spin"></i></span>
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="success-message" id="successMessage">
+                    <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Thank You So Much!</h3>
+                    <p>
+                        Your message has been received with gratitude. Our team will get back
+                        to you within 24 hours. We're excited to help you on your wellness journey!
+                    </p>
+                    <button class="btn btn-outline" id="sendAnother">Send Another Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <span class="logo-icon">🍽️</span>
+                        <span class="logo-text">Nourish<span class="logo-accent">Plan</span></span>
+                    </a>
+                    <p>
+                        Empowering healthier lives through thoughtful, personalized meal planning.
+                        Your wellness is our passion.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Weight Management</a></li>
+                        <li><a href="#services">Family Plans</a></li>
+                        <li><a href="#services">Athlete Nutrition</a></li>
+                        <li><a href="#services">Vegan Plans</a></li>
+                        <li><a href="#services">Medical Diets</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-group">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> hello@nourishplan.com</li>
+                        <li><i class="fas fa-phone"></i> (800) 555-MEAL</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 245 Park Ave, NYC</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 NourishPlan. All rights reserved. Crafted with 💗 for your wellness.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
